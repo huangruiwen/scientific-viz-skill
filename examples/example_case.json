@@ -1,0 +1,5 @@
+{
+  "case_id": "demo-synthetic-iris",
+  "intent": "比较三个物种的花瓣长度分布",
+  "output_contract": ["case_id", "status", "analysis_results", "sources"]
+}
